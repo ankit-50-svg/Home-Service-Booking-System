@@ -1,0 +1,129 @@
+@media (max-width: 767.98px) {
+    .sidebar {
+        display: flex !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 70px !important;
+        height: 100vh;
+        padding: 12px 0 !important;
+        overflow-x: hidden;
+    }
+
+    .logo-area {
+        height: auto;
+        justify-content: center;
+        padding: 12px 0;
+    }
+
+    .logo-text,
+    .menu-title,
+    .admin-info {
+        display: none !important;
+    }
+
+    .menu {
+        padding: 0 6px !important;
+    }
+
+    .menu a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        min-height: 44px;
+        margin: 4px auto !important;
+        padding: 10px 0 !important;
+        overflow: hidden;
+        font-size: 0 !important;
+        line-height: 1;
+    }
+
+    .menu a::before {
+        font-size: 20px;
+        line-height: 1;
+    }
+
+    .menu a[href*="dashboard.php"]::before { content: "\25A6"; }
+    .menu a[href*="users.php"]::before { content: "\1F465"; }
+    .menu a[href*="providers.php"]::before { content: "\1F6E0"; }
+    .menu a[href*="bookings.php"]::before { content: "\1F4C5"; }
+    .menu a[href*="services.php"]::before { content: "\1F527"; }
+    .menu a[href*="categories.php"]::before { content: "\25C8"; }
+    .menu a[href*="payments.php"]::before { content: "\20B9"; }
+    .menu a[href*="reviews.php"]::before { content: "\2605"; }
+    .menu a[href*="reports.php"]::before { content: "\1F4CA"; }
+    .menu a[href*="login-activity.php"]::before { content: "\23F1"; }
+    .menu a[href*="notifications.php"]::before { content: "\1F514"; }
+    .menu a[href*="ai-logs.php"]::before { content: "\1F916"; }
+    .menu a[href*="settings.php"]::before { content: "\2699"; }
+
+    .admin-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 4px !important;
+    }
+
+    .admin-circle {
+        margin: 0;
+    }
+
+    .admin-bottom .logout {
+        min-height: 40px;
+        margin: 0;
+        font-size: 0 !important;
+    }
+
+    .admin-bottom .logout::before {
+        content: "\21AA";
+        font-size: 20px;
+    }
+
+    .main,
+    .main-content,
+    .admin-main {
+        width: calc(100% - 70px) !important;
+        min-width: 0;
+        margin-left: 70px !important;
+    }
+
+    .content,
+    .admin-content {
+        min-width: 0;
+        padding: 16px 14px !important;
+    }
+
+    .main-content > *,
+    .main > *,
+    .admin-main > * {
+        min-width: 0;
+    }
+
+    .main-content [class*="grid"],
+    .main [class*="grid"],
+    .admin-main [class*="grid"] {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .main-content [class*="grid"] > *,
+    .main [class*="grid"] > *,
+    .admin-main [class*="grid"] > * {
+        min-width: 0;
+    }
+
+    .table-container,
+    .table-responsive,
+    .table-wrapper,
+    .table-wrap,
+    .table-card,
+    .content-card {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: auto;
+        box-sizing: border-box;
+        -webkit-overflow-scrolling: touch;
+    }
+}

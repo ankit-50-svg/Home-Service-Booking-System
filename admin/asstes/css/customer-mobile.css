@@ -1,0 +1,40 @@
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 75px !important;
+        height: 100vh;
+        height: 100dvh;
+        padding: 20px 10px !important;
+    }
+
+    .sidebar > .logo {
+        justify-content: center;
+        padding: 0 0 20px;
+    }
+
+    .sidebar .logo > span,
+    .sidebar .menu-title,
+    .sidebar .nav-link > span {
+        display: none !important;
+    }
+
+    .sidebar .nav-link {
+        justify-content: center;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .sidebar .nav-link i {
+        width: auto;
+    }
+
+    .sidebar .logout {
+        left: 10px;
+        right: 10px;
+    }
+
+    .main {
+        width: calc(100% - 75px);
+        min-width: 0;
+        margin-left: 75px !important;
+    }
+}

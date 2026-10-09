@@ -1,0 +1,294 @@
+/* ==========================================
+   HOMESERVICE - GLOBAL DARK MODE
+   ========================================== */
+
+
+/* Main Page */
+
+body.dark-mode {
+    background: #111827 !important;
+    color: #f8fafc !important;
+}
+
+
+/* Main Content */
+
+body.dark-mode .main {
+    background: #111827;
+}
+
+
+/* Topbar */
+
+body.dark-mode .topbar {
+    background: #1f2937 !important;
+    border-color: #374151 !important;
+    color: #f8fafc !important;
+}
+
+
+/* Headings */
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: #f8fafc;
+}
+
+
+/* Normal Text */
+
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode label {
+    color: #d1d5db;
+}
+
+
+/* Sidebar */
+
+body.dark-mode .sidebar {
+    background: #0f172a;
+}
+
+
+/* Sidebar Menu */
+
+body.dark-mode .nav-link {
+    color: #cbd5e1;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+
+/* Cards */
+
+body.dark-mode .card,
+body.dark-mode .settings-card,
+body.dark-mode .service-card,
+body.dark-mode .booking-card,
+body.dark-mode .profile-card,
+body.dark-mode .dashboard-card {
+    background: #1f2937 !important;
+    border-color: #374151 !important;
+    color: #f8fafc !important;
+}
+
+
+/* Card Text */
+
+body.dark-mode .card-title,
+body.dark-mode .card-text {
+    color: #f8fafc;
+}
+
+
+/* Card Paragraph */
+
+body.dark-mode .card p {
+    color: #9ca3af;
+}
+
+
+/* Settings */
+
+body.dark-mode .settings-header {
+    border-color: #374151 !important;
+}
+
+body.dark-mode .setting-row {
+    border-color: #374151 !important;
+}
+
+body.dark-mode .settings-header p,
+body.dark-mode .setting-description {
+    color: #9ca3af !important;
+}
+
+
+/* Forms */
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: #374151 !important;
+    color: #f8fafc !important;
+    border-color: #4b5563 !important;
+}
+
+
+/* Placeholder */
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #9ca3af;
+}
+
+
+/* Input Focus */
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus,
+body.dark-mode select:focus {
+    background: #374151 !important;
+    color: #ffffff !important;
+    border-color: #60a5fa !important;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+
+/* Tables */
+
+body.dark-mode table {
+    color: #f8fafc !important;
+}
+
+body.dark-mode .table {
+    --bs-table-bg: #1f2937;
+    --bs-table-color: #f8fafc;
+    --bs-table-border-color: #374151;
+}
+
+body.dark-mode .table td,
+body.dark-mode .table th {
+    background: #1f2937 !important;
+    color: #f8fafc !important;
+    border-color: #374151 !important;
+}
+
+
+/* Dropdown */
+
+body.dark-mode .dropdown-menu {
+    background: #1f2937 !important;
+    border-color: #374151 !important;
+}
+
+body.dark-mode .dropdown-item {
+    color: #f8fafc !important;
+}
+
+body.dark-mode .dropdown-item:hover {
+    background: #374151 !important;
+}
+
+
+/* Modal */
+
+body.dark-mode .modal-content {
+    background: #1f2937 !important;
+    color: #f8fafc !important;
+    border-color: #374151 !important;
+}
+
+body.dark-mode .modal-header,
+body.dark-mode .modal-footer {
+    border-color: #374151 !important;
+}
+
+
+/* List Groups */
+
+body.dark-mode .list-group-item {
+    background: #1f2937 !important;
+    color: #f8fafc !important;
+    border-color: #374151 !important;
+}
+
+
+/* Buttons */
+
+body.dark-mode .btn-outline-primary {
+    color: #60a5fa;
+    border-color: #60a5fa;
+}
+
+body.dark-mode .btn-outline-primary:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+
+/* User Icon */
+
+body.dark-mode .user-icon {
+    background: #374151 !important;
+    color: #60a5fa !important;
+}
+
+
+/* Setting Icons */
+
+body.dark-mode .setting-icon {
+    background: #374151 !important;
+    color: #60a5fa !important;
+}
+
+
+/* Borders */
+
+body.dark-mode .border {
+    border-color: #374151 !important;
+}
+
+
+/* Muted Text */
+
+body.dark-mode .text-muted {
+    color: #9ca3af !important;
+}
+
+
+/* Bootstrap Background */
+
+body.dark-mode .bg-white {
+    background: #1f2937 !important;
+}
+
+body.dark-mode .bg-light {
+    background: #1f2937 !important;
+}
+
+
+/* Bootstrap Text */
+
+body.dark-mode .text-dark {
+    color: #f8fafc !important;
+}
+
+
+/* Horizontal Rule */
+
+body.dark-mode hr {
+    border-color: #374151;
+    opacity: 1;
+}
+
+
+/* Smooth Transition */
+
+body,
+.topbar,
+.card,
+.settings-card,
+.service-card,
+.booking-card,
+.profile-card,
+.dashboard-card,
+input,
+textarea,
+select,
+.dropdown-menu,
+.modal-content {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}

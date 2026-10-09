@@ -1,0 +1,71 @@
+/* Shared safeguards for narrow screens across public, customer, and admin pages. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    max-width: 100%;
+}
+
+img,
+video,
+canvas,
+iframe {
+    max-width: 100%;
+}
+
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 767.98px) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .row > *,
+    [class*="col-"],
+    .d-flex > *,
+    .grid > * {
+        min-width: 0;
+    }
+
+    .table-responsive,
+    .table-container,
+    .table-wrap,
+    .table-wrapper {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    input,
+    select,
+    textarea {
+        max-width: 100%;
+        font-size: 16px !important;
+    }
+
+    button,
+    input[type="button"],
+    input[type="submit"],
+    input[type="reset"] {
+        min-height: 42px;
+    }
+
+    .modal-dialog {
+        max-width: calc(100% - 1rem);
+        margin: 0.5rem auto;
+    }
+
+    .navbar-collapse {
+        max-height: calc(100dvh - 5rem);
+        overflow-y: auto;
+    }
+}
