@@ -5,7 +5,6 @@ A web-based platform where customers can book trusted professionals for home ser
 
 live demo : https://ankittp1.gamer.free/
 
-live demo [admin panel login pages] : https://ankittp1.gamer.free/admin/login.php
 ---
 
 ## ✨ Features
